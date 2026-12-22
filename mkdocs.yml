@@ -103,6 +103,7 @@ nav:
       - Content Filter: validators/detection/content-filter.md
       - Compliance Check: validators/detection/compliance-check.md
       - Formula Injection Detector: validators/detection/formula-injection-detector.md
+      - Patronus Checks: validators/detection/patronus.md
       - SQL Injection Detector: validators/detection/sql-injection-detector.md
       - XSS Detector: validators/detection/xss-detector.md
       - XXE Detector: validators/detection/xxe-detector.md
