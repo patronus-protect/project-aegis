@@ -41,6 +41,9 @@ dependencies = [
 # floor is the version this client is tested against; it provides the orchestration V2
 # API the client uses, including LLMModelDetails.drop_unsupported_params.
 sap-ai-core = ["sap-ai-sdk-gen>=7.5.0"]
+# The Patronus validators run the local Patronus Ark Core scanner, imported lazily at
+# validator construction.
+patronus = ["patronus-ark-core>=0.2,<0.3"]
 dev = [
     "pytest>=7.0",
     "pytest-asyncio>=0.21",

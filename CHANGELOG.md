@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Patronus validators** (optional `patronus` extra): `PatronusPrivacyCheck`, `PatronusPrivacyRedactor`,
+  `PatronusSecurityCheck`, `PatronusShellCheck` and `PatronusModerationCheck` find personal data, secrets, prompt
+  attacks, risky shell commands and toxic content with Patronus Ark Core on the local CPU.
+
 ## [1.1.1] - 2026-12-21
 
 ### Fixed
